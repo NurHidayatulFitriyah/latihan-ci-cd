@@ -1,2 +1,3 @@
 def tambah(a, b):
-    return a+b
+    """Menjumlahkan dua bilangan."""
+    return a + b
